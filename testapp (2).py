@@ -69,7 +69,7 @@ if st.button("ยืนยันการจองออกแบบ"):
     st.subheader("สรุปรายการออกแบบบ้าน")
 
     st.write("ชื่อลูกค้า:",name)
-    st.write("สไตล์การตกแต่ง:",ticket)
+    st.write("สไตล์การตกแต่ง:",name)
     st.write("จำนวน:",quantity,"ห้อง")
     st.write("ราคาต่อห้อง:",price,"บาท")
 
